@@ -1,0 +1,20 @@
+﻿{
+    "id":  "AchievementControl",
+    "name":  "Steam Achievement Control",
+    "author":  "ModTheDice",
+    "version":  "0.1.0",
+    "description":  "Manage Steam achievement unlocking with 3 modes in F8 -\u003e Config or console (\u0027ach_policy\u0027): 默认 (Default), 永远允许 (AlwaysAllow), 永远阻止 (AlwaysBlock).",
+    "game_version":  "\u003e=1.0.0",
+    "has_dll":  true,
+    "has_bundle":  false,
+    "extra_dlls":  [
+
+                   ],
+    "affects_gameplay":  false,
+    "dependencies":  [
+                         "ModTheDice.Core"
+                     ],
+    "conflicts":  [
+
+                  ]
+}
